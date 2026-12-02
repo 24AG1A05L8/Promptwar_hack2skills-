@@ -1,0 +1,9 @@
+{
+  "name": "JANASETU AI",
+  "description": "Intelligent Public Service & Community Development Platform connecting citizens with civic, water, agriculture, health, disaster, and government services.",
+  "requestFramePermissions": [
+    "geolocation",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
